@@ -1,0 +1,20 @@
+# fichier compiler par gccc
+*.o
+*.obj
+*.exe
+*.out
+gestion_etudiants
+gestion_etudiants.exe
+
+# fichier de donnes personnel
+*.dat
+
+# dossier des editeur vscode
+.vscode/
+.idea/
+*.swp
+*.swo
+
+#fichiers inutiles de windous
+Thumbs.db
+desktop.ini
